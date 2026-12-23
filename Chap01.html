@@ -412,7 +412,7 @@
 </ul>
 </li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conditional-probability">Conditional probability</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bayes-theorem">Bayes’ theorem</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bayes-theorem-along-with-traditional-names-for-its-components">Bayes’ theorem, along with traditional names for its components</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretations-of-probability">Interpretations of probability</a><ul class="nav section-nav flex-column">
@@ -425,6 +425,7 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#probabilities-associated-to-random-variables">Probabilities associated to random variables</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#expectation">Expectation</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-expectation">Rules for expectation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#independence">Independence</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variance">Variance</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-variance">Rules for variance</a></li>
 </ul>
@@ -442,12 +443,13 @@
                   
   <section class="tex2jax_ignore mathjax_ignore" id="chapter-1">
 <h1>Chapter 1<a class="headerlink" href="#chapter-1" title="Link to this heading">#</a></h1>
+<p>We review basic definitions and concepts from probability theory. The amount we need for our course is light, in part since many of the questions we will deal with involve ‘how do you know what probability measure you are dealing with in the first place,’ and not ‘what do you do with it once you’ve got it.’ If one hasn’t seen these concepts before, take this as an opportunity for a first acquaintane; we will heigthen our mastery of this material in due course.</p>
 <section id="sample-space">
 <h2>Sample space<a class="headerlink" href="#sample-space" title="Link to this heading">#</a></h2>
 <p>We use <span class="math notranslate nohighlight">\(\Omega\)</span> for the sample space (the symbol <span class="math notranslate nohighlight">\(\Omega\)</span> is the capital Greek letter ‘omega’). It can be conceived of as the source from which you are drawing data. If you are studying people, it is the set of people you are studying. If you are studying cities, it is the set of cities you are studying. If you are studying countries, it is the set of countries you are studying. It can also be conceived more abstractly as some collection of anticipated outcomes or scenarios from which you are going to eventually sample data (e.g. <span class="math notranslate nohighlight">\(n\)</span> coin flips, <span class="math notranslate nohighlight">\(n\)</span> moves in the game).</p>
 <p>We use set-theoretic notation to denote subsets of <span class="math notranslate nohighlight">\(\Omega\)</span> and other sets:</p>
 <ul class="simple">
-<li><p>Intersection of <span class="math notranslate nohighlight">\(A,B\)</span>, symbol <span class="math notranslate nohighlight">\(A\cap B\)</span>, definition: <span class="math notranslate nohighlight">\(A\cap B= \{x\in \Omega: x\in A \wedge x\in B\}\)</span></p></li>
+<li><p>Intersection of <span class="math notranslate nohighlight">\(A,B\)</span>, symbol <span class="math notranslate nohighlight">\(A\cap B\)</span> or just <span class="math notranslate nohighlight">\(A,B\)</span>, definition: <span class="math notranslate nohighlight">\(A\cap B= \{x\in \Omega: x\in A \wedge x\in B\}\)</span></p></li>
 <li><p>Union of <span class="math notranslate nohighlight">\(A,B\)</span>, symbol <span class="math notranslate nohighlight">\(A\cup B\)</span>, definition: <span class="math notranslate nohighlight">\(A\cup B= \{x\in \Omega: x\in A \vee x\in B\}\)</span></p></li>
 <li><p>Difference of <span class="math notranslate nohighlight">\(A\)</span> from <span class="math notranslate nohighlight">\(B\)</span>, symbol <span class="math notranslate nohighlight">\(A\setminus B\)</span> or <span class="math notranslate nohighlight">\(A-B\)</span>, definition: <span class="math notranslate nohighlight">\(A\setminus B = \{x\in \Omega: x\in A \wedge x\notin B\}\)</span></p></li>
 <li><p>Relative complement of <span class="math notranslate nohighlight">\(A\)</span>, symbol <span class="math notranslate nohighlight">\(A^c\)</span> or <span class="math notranslate nohighlight">\(\overline{A}\)</span>, definition: <span class="math notranslate nohighlight">\(A^c = \overline{A} =\{x\in \Omega: \neg (x\in A)\}\)</span></p></li>
@@ -475,7 +477,7 @@
 <p>Proof:</p>
 <p>When <span class="math notranslate nohighlight">\(A\subseteq B\)</span> we have <span class="math notranslate nohighlight">\(B=A\cup (B\setminus A)\)</span> and <span class="math notranslate nohighlight">\(A,B\setminus A\)</span> are disjoint. (Draw the picture)</p>
 <p>We then appeal to finite additivity as follows:</p>
-<p><span class="math notranslate nohighlight">\(P(B) = P(A)+P(B-A)\geq P(A)\)</span></p>
+<p><span class="math notranslate nohighlight">\(P(B) = P(A)+P(B\setminus A)\geq P(A)\)</span></p>
 <p>For the last inequality, we appeal to non-negativity.</p>
 </section>
 <section id="proposition-relative-complements">
@@ -601,12 +603,12 @@
 <p>Suppose that <span class="math notranslate nohighlight">\(P\)</span> is a probability measure and <span class="math notranslate nohighlight">\(P(E)&gt;0\)</span>. Then the <em>conditional probability</em> <span class="math notranslate nohighlight">\(P(H\mid E)\)</span> of <span class="math notranslate nohighlight">\(H\)</span> given <span class="math notranslate nohighlight">\(E\)</span> is <span class="math notranslate nohighlight">\(P(H\mid E)=\frac{P(H\cap E)}{P(E)}\)</span>.</p>
 <p>If conditional probabilties <span class="math notranslate nohighlight">\(P(H\mid E)\)</span> are being mentioned, one assumes that <span class="math notranslate nohighlight">\(P(E)&gt;0\)</span>.</p>
 </section>
-<section id="bayes-theorem">
-<h3>Bayes’ theorem<a class="headerlink" href="#bayes-theorem" title="Link to this heading">#</a></h3>
+<section id="bayes-theorem-along-with-traditional-names-for-its-components">
+<h3>Bayes’ theorem, along with traditional names for its components<a class="headerlink" href="#bayes-theorem-along-with-traditional-names-for-its-components" title="Link to this heading">#</a></h3>
 <div class="math notranslate nohighlight">
-\[P(H\mid E) = \frac{P(E\mid H)\cdot P(H)}{P(E)}\]</div>
+\[P(H\mid E) = \frac{P(E\mid H)\cdot P(H)}{P(E)}, \hspace{20mm} \mathrm{posterior\;probability}= \frac{\mathrm{likelihood} \times \mathrm{prior\;probability} }{\mathrm{probability\;of\;evidence} } \]</div>
 <p><em>Proof</em>:</p>
-<p>Bayes’ formula can be verified by moving from the right-to-left, with the probabilities of the hypotheses cancelling on top and bottom:</p>
+<p>This can be verified by moving from the right-to-left, with the probabilities of the hypotheses cancelling on top and bottom:</p>
 <div class="math notranslate nohighlight">
 \[ \frac{P(E\mid H)\cdot P(H)}{P(E)} = \frac{P(E\cap H)\cdot P(H)}{P(H)\cdot P(E)} = \frac{P(H\cap E)}{P(E)} = P(H\mid E)\]</div>
 </section>
@@ -654,8 +656,8 @@
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(P(X\geq x)\)</span> is an abbreviation for <span class="math notranslate nohighlight">\(P(\{\omega\in \Omega: X(\omega)\geq x\})\)</span>, i.e. the probability that the random variable took value <span class="math notranslate nohighlight">\(\geq x\)</span>.</p></li>
 <li><p><span class="math notranslate nohighlight">\(P(X= x)\)</span> is an abbreviation for <span class="math notranslate nohighlight">\(P(\{\omega\in \Omega: X(\omega)= x\})\)</span>, i.e. the probability that the random variable took value <span class="math notranslate nohighlight">\(x\)</span>.</p></li>
+<li><p><span class="math notranslate nohighlight">\(P(X\in A)\)</span> is an abbreviation for <span class="math notranslate nohighlight">\(P(\{\omega\in \Omega: X(\omega)\in A\})\)</span>, i.e. the probability that the random variable takes values in <span class="math notranslate nohighlight">\(A\)</span>, a set of real numbers.</p></li>
 </ul>
-<p>Other related notation like <span class="math notranslate nohighlight">\(P(X&lt;x)\)</span> is defined similarly.</p>
 </section>
 <section id="expectation">
 <h3>Expectation<a class="headerlink" href="#expectation" title="Link to this heading">#</a></h3>
@@ -676,6 +678,13 @@
 <li><p>If <span class="math notranslate nohighlight">\(X\geq Y\)</span> everywhere, then <span class="math notranslate nohighlight">\(\mathbb{E}X\geq \mathbb{E}Y\)</span>.</p></li>
 </ol>
 </section>
+<section id="independence">
+<h3>Independence<a class="headerlink" href="#independence" title="Link to this heading">#</a></h3>
+<p>Random variables <span class="math notranslate nohighlight">\(X,Y\)</span> are <em>independent</em> if <span class="math notranslate nohighlight">\(P(X\in A, Y\in B)=P(X\in A)\cdot P(Y\in B)\)</span>.</p>
+<p>Similarly, random variables <span class="math notranslate nohighlight">\(X,Y,Z\)</span> are <em>independent</em> if <span class="math notranslate nohighlight">\(P(X\in A, Y\in B, Z\in C)=P(X\in A)\cdot P(Y\in B)\cdot P(Z\in C)\)</span>.</p>
+<p>Intuitively this means that the probabilities of the one don’t impact the probabilities of the other. This is borne out by the fact that if <span class="math notranslate nohighlight">\(X,Y\)</span> are independent then <span class="math notranslate nohighlight">\(\mathbb{E}[XY]=\mathbb{E}[X]\cdot \mathbb{E}[Y]\)</span></p>
+<p>It is common to assume that sampling takes the form of random variables <span class="math notranslate nohighlight">\(X_1, \ldots, X_n\)</span> where these are independent. Intuitively <span class="math notranslate nohighlight">\(X_1\)</span> is the first sample (or measurement), <span class="math notranslate nohighlight">\(X_2\)</span> is the second sample (or measurement), etc.</p>
+</section>
 <section id="variance">
 <h3>Variance<a class="headerlink" href="#variance" title="Link to this heading">#</a></h3>
 <p>We define the <em>variance</em> of <span class="math notranslate nohighlight">\(X\)</span> to be the following</p>
@@ -691,6 +700,7 @@
 <ul class="simple">
 <li><p><span class="math notranslate nohighlight">\(\mathrm{Var}(X) = \mathbb{E}[X^2] - (\mathbb{E} X)^2\)</span></p></li>
 <li><p><span class="math notranslate nohighlight">\(\mathrm{Var}(cX+d) = c^2 \mathrm{Var}(X)\)</span></p></li>
+<li><p><span class="math notranslate nohighlight">\(\mathrm{Var}(X+Y) = \mathrm{Var}(X)+\mathrm{Var}(Y)\)</span> if <span class="math notranslate nohighlight">\(X,Y\)</span> are independent</p></li>
 </ul>
 </section>
 </section>
@@ -774,7 +784,7 @@
 </ul>
 </li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#conditional-probability">Conditional probability</a></li>
-<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bayes-theorem">Bayes’ theorem</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#bayes-theorem-along-with-traditional-names-for-its-components">Bayes’ theorem, along with traditional names for its components</a></li>
 </ul>
 </li>
 <li class="toc-h2 nav-item toc-entry"><a class="reference internal nav-link" href="#interpretations-of-probability">Interpretations of probability</a><ul class="nav section-nav flex-column">
@@ -787,6 +797,7 @@
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#probabilities-associated-to-random-variables">Probabilities associated to random variables</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#expectation">Expectation</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-expectation">Rules for expectation</a></li>
+<li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#independence">Independence</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#variance">Variance</a></li>
 <li class="toc-h3 nav-item toc-entry"><a class="reference internal nav-link" href="#rules-for-variance">Rules for variance</a></li>
 </ul>
