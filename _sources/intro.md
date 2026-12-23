@@ -2,6 +2,8 @@
 
 This is the lecture notes for [Sean Walsh](https://swalsh108.org)'s [Philos 133C in Winter 2027](https://bruinlearn.ucla.edu/courses/245781). Questions? Email walsh at ucla.edu
 
+See chapters to the left. Each chapter roughly corresponds to a day of class.
+
 ## Aims and goals
 
 This is an overview of the philosophy of statistics. The first half of course is focused on philosophical aspects of estimation and hypothesis testing in the founding figures of Neyman-Pearson, Fisher, de Finetti and their modern proponents in philosophy and statistics like Mayo and Royall and Howson-Urbach. The second half of the course is topics, including: how statistical learning complicates the previous picture, different accounts of causality (both potential outcomes and causal modeling), and philosophical applications of divergences. We are going to use the historical development to orientate the discussion.
