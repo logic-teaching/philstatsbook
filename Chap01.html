@@ -449,7 +449,7 @@
 <ul class="simple">
 <li><p>Intersection of <span class="math notranslate nohighlight">\(A,B\)</span>, symbol <span class="math notranslate nohighlight">\(A\cap B\)</span>, definition: <span class="math notranslate nohighlight">\(A\cap B= \{x\in \Omega: x\in A \wedge x\in B\}\)</span></p></li>
 <li><p>Union of <span class="math notranslate nohighlight">\(A,B\)</span>, symbol <span class="math notranslate nohighlight">\(A\cup B\)</span>, definition: <span class="math notranslate nohighlight">\(A\cup B= \{x\in \Omega: x\in A \vee x\in B\}\)</span></p></li>
-<li><p>Difference of <span class="math notranslate nohighlight">\(A\)</span> from <span class="math notranslate nohighlight">\(B\)</span>, symbol <span class="math notranslate nohighlight">\(A-B\)</span>, definition: <span class="math notranslate nohighlight">\(A\setminus B = \{x\in \Omega: x\in A \wedge x\notin B\}\)</span></p></li>
+<li><p>Difference of <span class="math notranslate nohighlight">\(A\)</span> from <span class="math notranslate nohighlight">\(B\)</span>, symbol <span class="math notranslate nohighlight">\(A\setminus B\)</span> or <span class="math notranslate nohighlight">\(A-B\)</span>, definition: <span class="math notranslate nohighlight">\(A\setminus B = \{x\in \Omega: x\in A \wedge x\notin B\}\)</span></p></li>
 <li><p>Relative complement of <span class="math notranslate nohighlight">\(A\)</span>, symbol <span class="math notranslate nohighlight">\(A^c\)</span> or <span class="math notranslate nohighlight">\(\overline{A}\)</span>, definition: <span class="math notranslate nohighlight">\(A^c = \overline{A} =\{x\in \Omega: \neg (x\in A)\}\)</span></p></li>
 </ul>
 <p>As one can see from the definitions, intersection acts like conjunction, and all the usual rules of conjunction transfer over, e.g. <span class="math notranslate nohighlight">\(A\cap B=B\cap A\)</span>. Ditto for union and disjunction, and relative complement and negation.</p>
@@ -473,7 +473,7 @@
 <h3>Proposition (monotonicity)<a class="headerlink" href="#proposition-monotonicity" title="Link to this heading">#</a></h3>
 <p>For all events <span class="math notranslate nohighlight">\(A,B\)</span> if <span class="math notranslate nohighlight">\(A\subseteq B\)</span> then <span class="math notranslate nohighlight">\(P(A)\leq P(B)\)</span></p>
 <p>Proof:</p>
-<p>When <span class="math notranslate nohighlight">\(A\subseteq B\)</span> we have <span class="math notranslate nohighlight">\(B=A\cup (B-A)\)</span> and <span class="math notranslate nohighlight">\(A,B-A\)</span> are disjoint. (Draw the picture)</p>
+<p>When <span class="math notranslate nohighlight">\(A\subseteq B\)</span> we have <span class="math notranslate nohighlight">\(B=A\cup (B\setminus A)\)</span> and <span class="math notranslate nohighlight">\(A,B\setminus A\)</span> are disjoint. (Draw the picture)</p>
 <p>We then appeal to finite additivity as follows:</p>
 <p><span class="math notranslate nohighlight">\(P(B) = P(A)+P(B-A)\geq P(A)\)</span></p>
 <p>For the last inequality, we appeal to non-negativity.</p>
@@ -487,7 +487,7 @@
 <section id="convention-on-finitude-of-sample-space-and-singletons">
 <h3>Convention on finitude of sample space and singletons<a class="headerlink" href="#convention-on-finitude-of-sample-space-and-singletons" title="Link to this heading">#</a></h3>
 <p>For most purposes in our course, we can pretend that the sample space <span class="math notranslate nohighlight">\(\Omega\)</span> is finite.</p>
-<p>While not always true, this will be ‘morally true’, in that the philosophical morals we draw will continue to hold if one developed the theory further.</p>
+<p>While not always true, this will be ‘morally true’, in that the philosophical morals we draw will largely continue to hold if one developed the theory further.</p>
 <p>When the sample space <span class="math notranslate nohighlight">\(\Omega\)</span> is finite, we abbreviate <span class="math notranslate nohighlight">\(P(\{\omega\})\)</span> as <span class="math notranslate nohighlight">\(P(\omega)\)</span> for elements <span class="math notranslate nohighlight">\(\omega\)</span> of the sample space <span class="math notranslate nohighlight">\(\Omega\)</span>. (The symbol <span class="math notranslate nohighlight">\(\omega\)</span> is the lower case Greek letter ‘omega’).</p>
 </section>
 <section id="visualizing">
