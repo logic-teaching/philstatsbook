@@ -14,87 +14,83 @@
   
   <script data-cfasync="false">
     document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
-    document.documentElement.dataset.theme = localStorage.getItem("theme") || "light";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
   </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
   
   <!-- Loaded before other Sphinx assets -->
-  <link href="_static/styles/theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
-<link href="_static/styles/bootstrap.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
-<link href="_static/styles/pydata-sphinx-theme.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
+  <link href="_static/styles/theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=55c26ed414f5f8a31ebb" rel="stylesheet" />
 
-  
-  <link href="_static/vendor/fontawesome/6.5.1/css/all.min.css?digest=8d27b9dea8ad943066ae" rel="stylesheet" />
-  <link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-solid-900.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-brands-400.woff2" />
-<link rel="preload" as="font" type="font/woff2" crossorigin href="_static/vendor/fontawesome/6.5.1/webfonts/fa-regular-400.woff2" />
-
-    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b76e3c8a" />
-    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=384b581d" />
-    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=13237357" />
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=03e43079" />
+    <link rel="stylesheet" type="text/css" href="_static/styles/sphinx-book-theme.css?v=3c74b3bc" />
+    <link rel="stylesheet" type="text/css" href="_static/togglebutton.css?v=9c3e77be" />
     <link rel="stylesheet" type="text/css" href="_static/copybutton.css?v=76b2166b" />
-    <link rel="stylesheet" type="text/css" href="_static/mystnb.4510f1fc1dee50b3e5859aac5469c37c29e427902b24a333a5f9fcb2f0b3ac41.css" />
+    <link rel="stylesheet" type="text/css" href="_static/mystnb.11b39860a7a0cbfd473a3ad8a317855267ff0bd372690045ca344a6b62be495e.css" />
     <link rel="stylesheet" type="text/css" href="_static/sphinx-thebe.css?v=4fa983c6" />
-    <link rel="stylesheet" type="text/css" href="_static/design-style.1e8bd061cd6da7fc9cf755528e8ffc24.min.css?v=0a3b3ea7" />
+    <link rel="stylesheet" type="text/css" href="_static/sphinx-design.min.css?v=6a604523" />
   
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=55c26ed414f5f8a31ebb"></script>
   <!-- Pre-loaded scripts that we'll load fully later -->
-  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae" />
-<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae" />
-  <script src="_static/vendor/fontawesome/6.5.1/js/all.min.js?digest=8d27b9dea8ad943066ae"></script>
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb" />
 
     <script src="_static/documentation_options.js?v=9eb32ce0"></script>
-    <script src="_static/doctools.js?v=888ff710"></script>
+    <script src="_static/doctools.js?v=9a2dae69"></script>
     <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
     <script src="_static/clipboard.min.js?v=a7894cd8"></script>
     <script src="_static/copybutton.js?v=f281be69"></script>
-    <script src="_static/scripts/sphinx-book-theme.js?v=efea14e4"></script>
+    <script src="_static/scripts/sphinx-book-theme.js?v=fab101a9"></script>
     <script>let toggleHintShow = 'Click to show';</script>
     <script>let toggleHintHide = 'Click to hide';</script>
     <script>let toggleOpenOnPrint = 'true';</script>
-    <script src="_static/togglebutton.js?v=4a39c7ea"></script>
+    <script src="_static/togglebutton.js?v=b8b12719"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
-    <script src="_static/design-tabs.js?v=36754332"></script>
+    <script data-sd-tabs-storage-prefix="sphinx-design-tab-id-" src="_static/design-tabs.js?v=fcb327ea"></script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script async="async" src="_static/sphinx-thebe.js?v=c100c467"></script>
     <script>var togglebuttonSelector = '.toggle, .admonition.dropdown';</script>
     <script>const THEBE_JS_URL = "https://unpkg.com/thebe@0.8.2/lib/index.js"; const thebe_selector = ".thebe,.cell"; const thebe_selector_input = "pre"; const thebe_selector_output = ".output, .cell_output"</script>
     <script>DOCUMENTATION_OPTIONS.pagename = 'references';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
     <link rel="index" title="Index" href="genindex.html" />
     <link rel="search" title="Search" href="search.html" />
-    <link rel="prev" title="Chapter 16" href="Chap16.html" />
+    <link rel="prev" title="Chapter 1" href="Chap01.html" />
   <meta name="viewport" content="width=device-width, initial-scale=1"/>
   <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
   </head>
+  <body data-default-mode="">
   
   
-  <body data-bs-spy="scroll" data-bs-target=".bd-toc-nav" data-offset="180" data-bs-root-margin="0px 0px -60%" data-default-mode="">
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
 
-  
-  
-  <a id="pst-skip-link" class="skip-link" href="#main-content">Skip to main content</a>
   
   <div id="pst-scroll-pixel-helper"></div>
   
   <button type="button" class="btn rounded-pill" id="pst-back-to-top">
-    <i class="fa-solid fa-arrow-up"></i>
-    Back to top
-  </button>
-
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__primary"
-          id="__primary"/>
-  <label class="overlay overlay-primary" for="__primary"></label>
   
-  <input type="checkbox"
-          class="sidebar-toggle"
-          name="__secondary"
-          id="__secondary"/>
-  <label class="overlay overlay-secondary" for="__secondary"></label>
   
-  <div class="search-button__wrapper">
-    <div class="search-button__overlay"></div>
-    <div class="search-button__search-container">
+  
+  <dialog id="pst-search-dialog">
+    
 <form class="bd-search d-flex align-items-center"
       action="search.html"
       method="get">
@@ -102,7 +98,6 @@
   <input type="search"
          class="form-control"
          name="q"
-         id="search-input"
          placeholder="Search this book..."
          aria-label="Search this book..."
          autocomplete="off"
@@ -110,10 +105,55 @@
          autocapitalize="off"
          spellcheck="false"/>
   <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
-</form></div>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+    </div>
+    
   </div>
   
-    <header class="bd-header navbar navbar-expand-lg bd-navbar">
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
     </header>
   
 
@@ -122,7 +162,8 @@
       
       
       
-      <div class="bd-sidebar-primary bd-sidebar">
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar">
         
 
   
@@ -137,6 +178,8 @@
         <div class="sidebar-primary-item">
 
   
+    
+  
 
 <a class="navbar-brand logo" href="intro.html">
   
@@ -150,21 +193,17 @@
     
     
     <img src="_static/philstats.png" class="logo__image only-light" alt="Philstats - Home"/>
-    <script>document.write(`<img src="_static/philstats.png" class="logo__image only-dark" alt="Philstats - Home"/>`);</script>
+    <img src="_static/philstats.png" class="logo__image only-dark pst-js-only" alt="Philstats - Home"/>
   
   
 </a></div>
         <div class="sidebar-primary-item">
 
- <script>
- document.write(`
-   <button class="btn navbar-btn search-button-field search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <i class="fa-solid fa-magnifying-glass"></i>
-    <span class="search-button__default-text">Search</span>
-    <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
-   </button>
- `);
- </script></div>
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button></div>
         <div class="sidebar-primary-item"><nav class="bd-links bd-docs-nav" aria-label="Main">
     <div class="bd-toc-item navbar-nav active">
         
@@ -177,25 +216,6 @@
         </ul>
         <ul class="current nav bd-sidenav">
 <li class="toctree-l1"><a class="reference internal" href="Chap01.html">Chapter 1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap02.html">Chapter 2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap03.html">Chapter 3</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap04.html">Chapter 4</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Homework01.html">Homework 1</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap05.html">Chapter 5</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap06.html">Chapter 6</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap07.html">Chapter 7</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap08.html">Chapter 8</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap09.html">Chapter 9</a></li>
-
-
-
-<li class="toctree-l1"><a class="reference internal" href="Homework02.html">Homework 2</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap10.html">Chapter 10</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap11.html">Chapter 11</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap12.html">Chapter 12</a></li>
-
-<li class="toctree-l1"><a class="reference internal" href="Chap15.html">Chapter 15</a></li>
-<li class="toctree-l1"><a class="reference internal" href="Chap16.html">Chapter 16</a></li>
 <li class="toctree-l1 current active"><a class="current reference internal" href="#">References</a></li>
 </ul>
 
@@ -205,14 +225,19 @@
   
   
   <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
   </div>
-  
-  <div id="rtd-footer-container"></div>
 
 
       </div>
       
-      <main id="main-content" class="bd-main">
+      <main id="main-content" class="bd-main" role="main">
         
         
 
@@ -221,14 +246,14 @@
           <div class="bd-content">
             <div class="bd-article-container">
               
-              <div class="bd-header-article">
+              <div class="bd-header-article d-print-none">
 <div class="header-article-items header-article__inner">
   
     <div class="header-article-items__start">
       
-        <div class="header-article-item"><label class="sidebar-toggle primary-toggle btn btn-sm" for="__primary" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
+        <div class="header-article-item"><button class="sidebar-toggle primary-toggle btn btn-sm" title="Toggle primary sidebar" data-bs-placement="bottom" data-bs-toggle="tooltip">
   <span class="fa-solid fa-bars"></span>
-</label></div>
+</button></div>
       
     </div>
   
@@ -290,7 +315,7 @@
 
 
 <button onclick="toggleFullScreen()"
-  class="btn btn-sm btn-fullscreen-button"
+  class="btn btn-sm btn-fullscreen-button pst-navbar-icon"
   title="Fullscreen mode"
   data-bs-placement="bottom" data-bs-toggle="tooltip"
 >
@@ -304,24 +329,16 @@
 
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn theme-switch-button" title="light/dark" aria-label="light/dark" data-bs-placement="bottom" data-bs-toggle="tooltip">
-    <span class="theme-switch nav-link" data-mode="light"><i class="fa-solid fa-sun fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="dark"><i class="fa-solid fa-moon fa-lg"></i></span>
-    <span class="theme-switch nav-link" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg"></i></span>
-  </button>
-`);
-</script>
+<button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button pst-js-only" aria-label="Color mode" data-bs-title="Color mode"  data-bs-placement="bottom" data-bs-toggle="tooltip">
+  <i class="theme-switch fa-solid fa-sun                fa-lg" data-mode="light" title="Light"></i>
+  <i class="theme-switch fa-solid fa-moon               fa-lg" data-mode="dark"  title="Dark"></i>
+  <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg" data-mode="auto"  title="System Settings"></i>
+</button>
 
 
-<script>
-document.write(`
-  <button class="btn btn-sm navbar-btn search-button search-button__button" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+<button class="btn btn-sm pst-navbar-icon search-button search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
     <i class="fa-solid fa-magnifying-glass fa-lg"></i>
-  </button>
-`);
-</script>
+</button>
 
 </div></div>
       
@@ -351,197 +368,97 @@ document.write(`
 <h1>References<a class="headerlink" href="#references" title="Link to this heading">#</a></h1>
 <div class="docutils container" id="id1">
 <div role="list" class="citation-list">
-<div class="citation" id="id10" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Aka74<span class="fn-bracket">]</span></span>
-<p>H Akaike. A new look at the statistical model identification. <em>IEEE Trans. Automat. Contr.</em>, 19(6):716–723, December 1974.</p>
+<div class="citation" id="id15" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>AP08<span class="fn-bracket">]</span></span>
+<p>J D Angrist and Jorn-Steffen Pischke. <em>Mostly harmless econometrics: An empiricist's companion</em>. Princeton University Press, Princeton, NJ, December 2008.</p>
 </div>
-<div class="citation" id="id29" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>CH18<span class="fn-bracket">]</span></span>
-<p>Laura M Chihara and Tim C Hesterberg. <em>Mathematical Statistics with Resampling and R</em>. John Wiley &amp; Sons, September 2018.</p>
-</div>
-<div class="citation" id="id41" role="doc-biblioentry">
+<div class="citation" id="id2" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>DL95<span class="fn-bracket">]</span></span>
 <p>Andrew I Dale and Pierre-Simon Laplace. <em>Pierre-Simon Laplace Philosophical Essay on Probabilities</em>. Springer, 1995.</p>
 </div>
-<div class="citation" id="id39" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>DF64<span class="fn-bracket">]</span></span>
-<p>Bruno De Finetti. Foresight: its logical laws, its subjective sources. <em>Studies in subjective probability</em>, 1964:94–158, 1964.</p>
+<div class="citation" id="id4" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>dF37<span class="fn-bracket">]</span></span>
+<p>Bruno de Finetti. La prévision : ses lois logiques, ses sources subjectives. <em>Ann. Inst. Henri Poincare Probab. Stat.</em>, 7(1):1–68, 1937.</p>
 </div>
-<div class="citation" id="id45" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>DS11<span class="fn-bracket">]</span></span>
-<p>Morris H DeGroot and Mark J Schervish. <em>Probability and Statistics</em>. Pearson, 4 edition, January 2011.</p>
+<div class="citation" id="id9" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Eag11<span class="fn-bracket">]</span></span>
+<p>Antony Eagle. Probability primer. In Antony Eagle, editor, <em>Philosophy of Probability: Contemporary Readings</em>, pages 1–24. Routledge, 2011.</p>
 </div>
-<div class="citation" id="id18" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Edw92<span class="fn-bracket">]</span></span>
-<p>A W F Edwards. <em>Likelihood</em>. Johns Hopkins University Press, October 1992.</p>
+<div class="citation" id="id10" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Fis32<span class="fn-bracket">]</span></span>
+<p>R A Fisher. Inverse probability and the use of likelihood. <em>Math. Proc. Camb. Philos. Soc.</em>, 28(3):257–261, July 1932.</p>
 </div>
-<div class="citation" id="id31" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Efr79<span class="fn-bracket">]</span></span>
-<p>B Efron. Bootstrap methods: another look at the jackknife. <em>aos</em>, 7(1):1–26, January 1979.</p>
+<div class="citation" id="id12" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>FMW23<span class="fn-bracket">]</span></span>
+<p>Samuel C Fletcher and Conor Mayo-Wilson. Evidence in classical statistics. In <em>The Routledge Handbook of the Philosophy of Evidence</em>, pages 515–527. Routledge, London, 1st edition edition, November 2023.</p>
 </div>
-<div class="citation" id="id32" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Efr82<span class="fn-bracket">]</span></span>
-<p>Bradley Efron. <em>The jackknife, the bootstrap and other resampling plans</em>. SIAM, 1982.</p>
-</div>
-<div class="citation" id="id60" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>EM77<span class="fn-bracket">]</span></span>
-<p>Bradley Efron and Carl Morris. Stein's paradox in statistics. <em>Sci. Am.</em>, 236(5):119–127, 1977.</p>
-</div>
-<div class="citation" id="id13" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Fis22<span class="fn-bracket">]</span></span>
-<p>R A Fisher. On the mathematical foundations of theoretical statistics. <em>Philos. Trans. R. Soc. Lond.</em>, 222(594-604):309–368, January 1922.</p>
-</div>
-<div class="citation" id="id16" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Fis56<span class="fn-bracket">]</span></span>
-<p>Ronald A Fisher. <em>Statistical methods and scientific inference</em>. Hafner, 1956.</p>
-</div>
-<div class="citation" id="id59" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Fis90<span class="fn-bracket">]</span></span>
-<p>Ronald A Fisher. <em>Statistical Methods, Experimental Design, and Scientific Inference</em>. Oxford University Press, 1990.</p>
-</div>
-<div class="citation" id="id17" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Fit99<span class="fn-bracket">]</span></span>
-<p>B Fitelson. The plurality of bayesian measures of confirmation and the problem of measure sensitivity. <em>Philos. Sci.</em>, 1999.</p>
-</div>
-<div class="citation" id="id15" role="doc-biblioentry">
+<div class="citation" id="id26" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>FS10<span class="fn-bracket">]</span></span>
 <p>M Forster and E Sober. Why likelihood? In Mark L Taper and Subhash R Lele, editors, <em>The Nature of Scientific Evidence: Statistical, Philosophical, and Empirical Considerations</em>, pages 153–190. 2010.</p>
 </div>
-<div class="citation" id="id58" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Gal14<span class="fn-bracket">]</span></span>
-<p>Maria Carla Galavotti. Probability. In Martin Curd and Stathis Psillos, editors, <em>The Routledge Companion to Philosophy of Science</em>, pages 458–468. second edition, 2014.</p>
+<div class="citation" id="id20" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>HK12<span class="fn-bracket">]</span></span>
+<p>Gilbert Harman and Sanjeev Kulkarni. <em>Reliable Reasoning: Induction and Statistical Learning Theory</em>. MIT Press, January 2012.</p>
 </div>
-<div class="citation" id="id3" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Gil07<span class="fn-bracket">]</span></span>
-<p>Anthony S Gillies. Counterfactual scorekeeping. <em>Linguist. Philos.</em>, 30(3):329–360, June 2007.</p>
-</div>
-<div class="citation" id="id38" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Gly80<span class="fn-bracket">]</span></span>
-<p>Clark N Glymour. <em>Theory and Evidence</em>. Princeton University Press, 1980.</p>
-</div>
-<div class="citation" id="id19" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Hac56<span class="fn-bracket">]</span></span>
-<p>Ian Hacking. <em>Logic of Statistical Inference</em>. Cambridge University Press, 1956.</p>
-</div>
-<div class="citation" id="id11" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Has22<span class="fn-bracket">]</span></span>
-<p>Thomas Haslwanter. <em>An Introduction to Statistics with Python</em>. Springer, 2022.</p>
-</div>
-<div class="citation" id="id55" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Hit01<span class="fn-bracket">]</span></span>
-<p>Christopher Hitchcock. The intransitivity of causation revealed in equations and graphs. <em>J. Philos.</em>, 98(6):273–299, 2001.</p>
-</div>
-<div class="citation" id="id54" role="doc-biblioentry">
+<div class="citation" id="id18" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Hit09<span class="fn-bracket">]</span></span>
 <p>Christopher Hitchcock. Causal modelling. In <em>The Oxford Handbook of Causation</em>, pages 299–314. 2009.</p>
 </div>
 <div class="citation" id="id8" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Hol86<span class="fn-bracket">]</span></span>
-<p>Paul W Holland. Statistics and causal inference. <em>J. Am. Stat. Assoc.</em>, 81(396):945–960, December 1986.</p>
-</div>
-<div class="citation" id="id53" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>HU06<span class="fn-bracket">]</span></span>
 <p>Colin Howson and Peter Urbach. <em>Scientific Reasoning: The Bayesian Approach</em>. Open Court Publishing, 2006.</p>
 </div>
+<div class="citation" id="id24" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>KJ92<span class="fn-bracket">]</span></span>
+<p>Samuel Kotz and Norman L Johnson. <em>Breakthroughs in Statistics Vol I: Foundations and Basic Theory</em>. Springer New York, 1992.</p>
+</div>
 <div class="citation" id="id7" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>IR15<span class="fn-bracket">]</span></span>
-<p>Guido W Imbens and Donald B Rubin. <em>Causal Inference in Statistics, Social, and Biomedical Sciences</em>. Cambridge University Press, April 2015.</p>
-</div>
-<div class="citation" id="id57" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Jef48<span class="fn-bracket">]</span></span>
-<p>Harold Jeffreys. <em>The Theory of Probability</em>. Oxford, 1948.</p>
-</div>
-<div class="citation" id="id56" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Joh16<span class="fn-bracket">]</span></span>
-<p>Kent Johnson. Realism and uncertainty of unobservable common causes in factor analysis. <em>Nous</em>, 50(2):329–355, June 2016.</p>
-</div>
-<div class="citation" id="id21" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Kas11<span class="fn-bracket">]</span></span>
-<p>Robert E Kass. Statistical inference: the big picture. <em>Stat. Sci.</em>, 26(1):1–9, February 2011.</p>
-</div>
-<div class="citation" id="id12" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>KK24<span class="fn-bracket">]</span></span>
-<p>Sadanori Konishi and Genshiro Kitagawa. <em>Information Criteria and Statistical Modeling</em>. Springer, 2024.</p>
-</div>
-<div class="citation" id="id2" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Lew73a<span class="fn-bracket">]</span></span>
-<p>David Lewis. Causation. <em>J. Philos.</em>, 70(17):556–567, 1973.</p>
-</div>
-<div class="citation" id="id4" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Lew73b<span class="fn-bracket">]</span></span>
-<p>David Lewis. <em>Counterfactuals</em>. Wiley, 1973.</p>
-</div>
-<div class="citation" id="id52" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>May96<span class="fn-bracket">]</span></span>
 <p>Deborah G Mayo. <em>Error and the Growth of Experimental Knowledge</em>. University of Chicago Press, August 1996.</p>
 </div>
-<div class="citation" id="id20" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>May18<span class="fn-bracket">]</span></span>
-<p>Deborah G Mayo. <em>Statistical Inference as Severe Testing: How to Get Beyond the Statistics Wars</em>. Cambridge University Press, September 2018.</p>
+<div class="citation" id="id11" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Ney57<span class="fn-bracket">]</span></span>
+<p>J Neyman. “inductive behavior” as a basic concept of philosophy of science. <em>Rev. Inst. Int. Stat.</em>, 25(1/3):7, 1957.</p>
 </div>
-<div class="citation" id="id30" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Mel14<span class="fn-bracket">]</span></span>
-<p>Joseph Melia. <em>Modality</em>. Routledge, December 2014.</p>
+<div class="citation" id="id16" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Ots22<span class="fn-bracket">]</span></span>
+<p>Jun Otsuka. <em>Thinking about statistics: The philosophical foundations</em>. Routledge, New York, November 2022.</p>
+</div>
+<div class="citation" id="id22" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>PH13<span class="fn-bracket">]</span></span>
+<p>L A Paul and Edward Jonathan Hall. <em>Causation: A User's Guide</em>. Oxford University Press, May 2013.</p>
+</div>
+<div class="citation" id="id13" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>PGJ16<span class="fn-bracket">]</span></span>
+<p>J Pearl, M Glymour, and N P Jewell. <em>Causal inference in statistics: A primer</em>. John Wiley &amp; Sons, 2016.</p>
+</div>
+<div class="citation" id="id5" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Pet17<span class="fn-bracket">]</span></span>
+<p>Martin Peterson. <em>An Introduction to Decision Theory</em>. Cambridge University Press, March 2017.</p>
 </div>
 <div class="citation" id="id6" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>MW14<span class="fn-bracket">]</span></span>
-<p>Stephen L Morgan and Christopher Winship. <em>Counterfactuals and Causal Inference: Methods and Principles for Social Research</em>. Cambridge University Press, November 2014.</p>
+<span class="label"><span class="fn-bracket">[</span>Pet26<span class="fn-bracket">]</span></span>
+<p>Richard Pettigrew. Divergences for philosophers. Unpublished, 2026. URL: <a class="reference external" href="https://philpapers.org/rec/PETDFP">https://philpapers.org/rec/PETDFP</a>.</p>
 </div>
-<div class="citation" id="id28" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>NP33<span class="fn-bracket">]</span></span>
-<p>J Neyman and E S Pearson. On the problem of the most efficient tests of statistical hypotheses. <em>Philosophical transactions of the Royal Society of London</em>, 231(694-706):289–337, 1933.</p>
-</div>
-<div class="citation" id="id47" role="doc-biblioentry">
+<div class="citation" id="id25" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Roy17<span class="fn-bracket">]</span></span>
 <p>Richard Royall. <em>Statistical Evidence: A Likelihood Paradigm</em>. Routledge, November 2017.</p>
 </div>
-<div class="citation" id="id51" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Sav72<span class="fn-bracket">]</span></span>
-<p>Leonard J Savage. <em>The Foundations of Statistics</em>. Dover, 1972.</p>
+<div class="citation" id="id19" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Spr16<span class="fn-bracket">]</span></span>
+<p>Jan Sprenger. Bayesianism vs. frequentism in statistical inference. In <em>The Oxford Handbook of Probability and Philosophy</em>, pages 382–405. 2016.</p>
 </div>
-<div class="citation" id="id9" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Sch78<span class="fn-bracket">]</span></span>
-<p>Gideon Schwarz. Estimating the dimension of a model. <em>Annals of Statistics</em>, 6(2):461–464, 1978.</p>
-</div>
-<div class="citation" id="id50" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Sob15<span class="fn-bracket">]</span></span>
-<p>Elliott Sober. <em>Ockham's Razors</em>. Cambridge University Press, July 2015.</p>
-</div>
-<div class="citation" id="id49" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Spr11<span class="fn-bracket">]</span></span>
-<p>Jan Sprenger. Science without (parametric) models: the case of bootstrap resampling. <em>Synthese</em>, 180(1):65–76, May 2011.</p>
-</div>
-<div class="citation" id="id5" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Sta68<span class="fn-bracket">]</span></span>
-<p>Robert C Stalnaker. A theory of conditionals. In <em>Ifs</em>, pages 41–55. Springer, 1968.</p>
-</div>
-<div class="citation" id="id42" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Sta87<span class="fn-bracket">]</span></span>
-<p>Robert C Stalnaker. <em>Inquiry</em>. MIT Press, March 1987.</p>
-</div>
-<div class="citation" id="id33" role="doc-biblioentry">
+<div class="citation" id="id17" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>Sti16<span class="fn-bracket">]</span></span>
 <p>Stephen M Stigler. <em>The Seven Pillars of Statistical Wisdom</em>. Harvard University Press, March 2016.</p>
 </div>
-<div class="citation" id="id35" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Tij12<span class="fn-bracket">]</span></span>
-<p>Henk Tijms. <em>Understanding Probability</em>. Cambridge University Press, June 2012.</p>
+<div class="citation" id="id21" role="doc-biblioentry">
+<span class="label"><span class="fn-bracket">[</span>Vap98<span class="fn-bracket">]</span></span>
+<p>Vladimir Naumovich Vapnik. <em>Statistical Learning Theory</em>. Wiley, September 1998.</p>
 </div>
-<div class="citation" id="id40" role="doc-biblioentry">
+<div class="citation" id="id3" role="doc-biblioentry">
 <span class="label"><span class="fn-bracket">[</span>vM57<span class="fn-bracket">]</span></span>
 <p>Richard von Mises. <em>Probability, Statistics and Truth</em>. Macmillan, New York, 1957.</p>
-</div>
-<div class="citation" id="id34" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Was13<span class="fn-bracket">]</span></span>
-<p>Larry Wasserman. <em>All of Statistics: A Concise Course in Statistical Inference</em>. Springer Science &amp; Business Media, December 2013.</p>
-</div>
-<div class="citation" id="id46" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Wil10<span class="fn-bracket">]</span></span>
-<p>Jon Williamson. <em>In Defence of Objective Bayesianism</em>. Oxford University Press, May 2010.</p>
-</div>
-<div class="citation" id="id37" role="doc-biblioentry">
-<span class="label"><span class="fn-bracket">[</span>Wit22<span class="fn-bracket">]</span></span>
-<p>Ludwig Wittgenstein. <em>Tractatus Logico-Philosophicus</em>. Routledge and Kegan Paul, London, 1922.</p>
 </div>
 </div>
 </div>
@@ -574,16 +491,16 @@ document.write(`
               
               
               
-                <footer class="prev-next-footer">
+                <footer class="prev-next-footer d-print-none">
                   
 <div class="prev-next-area">
     <a class="left-prev"
-       href="Chap16.html"
+       href="Chap01.html"
        title="previous page">
       <i class="fa-solid fa-angle-left"></i>
       <div class="prev-next-info">
         <p class="prev-next-subtitle">previous</p>
-        <p class="prev-next-title">Chapter 16</p>
+        <p class="prev-next-title">Chapter 1</p>
       </div>
     </a>
 </div>
@@ -592,8 +509,6 @@ document.write(`
             </div>
             
             
-              
-                <div class="bd-sidebar-secondary bd-toc"></div>
               
             
           </div>
@@ -638,8 +553,8 @@ By Sean Walsh
   </div>
   
   <!-- Scripts loaded after <body> so the DOM is not blocked -->
-  <script src="_static/scripts/bootstrap.js?digest=8d27b9dea8ad943066ae"></script>
-<script src="_static/scripts/pydata-sphinx-theme.js?digest=8d27b9dea8ad943066ae"></script>
+  <script defer src="_static/scripts/bootstrap.js?digest=55c26ed414f5f8a31ebb"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=55c26ed414f5f8a31ebb"></script>
 
   <footer class="bd-footer">
   </footer>
